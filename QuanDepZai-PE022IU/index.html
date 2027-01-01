@@ -1,7 +1,18 @@
 <!doctype html>
 <html lang="vi">
 <head>
-<meta charset="UTF-8">
+<meta charset="UTF-8"><script id="qd-clean-url">(() => {
+  if (!/^https?:$/.test(location.protocol) || !location.search) return;
+  const original = location.search.slice(1).split('&');
+  const keep = original.filter(part => {
+    const entry = new URLSearchParams(part).entries().next().value;
+    return !entry || !['source', 'utm_source'].includes(entry[0].toLowerCase()) ||
+      entry[1].toLowerCase() !== 'chatgpt.com';
+  });
+  if (keep.length === original.length) return;
+  history.replaceState(history.state, '', location.pathname + (keep.length && keep.join('&') ? '?' + keep.join('&') : '') + location.hash);
+})();
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#faf8f2">
 <title>QuanDepZai · Engineering Ethics · PE022IU</title>
